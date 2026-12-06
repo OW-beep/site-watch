@@ -109,4 +109,4 @@ tldr:
 
 ## 次の稽古
 
-家族で考える時間を作りたい方は、[家族で頭の体操](/posts/kazoku-taiso)へ。言葉で遊ぶ稽古は、[言葉あそびの体操](/posts/kotoba-asobi-taiso)で紹介しています。
+家族で考える時間を作りたい方は、[家族で頭の体操](/posts/kazoku-taiso)へ。言葉で遊ぶ稽古は、[言葉あそびの体操](/posts/kotoba-asobi-taiso)で紹介しています。教える前に「待つ」という場面の見直しは、[子どもの考える力は、親の「先回り」で減っていく](/posts/kodomo-sakimawari)もどうぞ。
