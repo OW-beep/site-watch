@@ -9,7 +9,7 @@ const hasPosts = (label: string) => getAllPosts().some((p) => !p.noindex && p.ca
 export function generateStaticParams() { return CATEGORIES.filter((c) => hasPosts(c.label)).map((c) => ({ category: c.slug })); }
 export function generateMetadata({ params }: { params: { category: string } }) {
   const c = getCategoryBySlug(params.category);
-  return c ? { title: c.label, description: c.desc } : {};
+  return c ? { title: `${c.label}の記事一覧`, description: c.desc } : {};
 }
 
 export default function CategoryPage({ params }: { params: { category: string } }) {

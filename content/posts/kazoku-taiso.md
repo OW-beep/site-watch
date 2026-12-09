@@ -117,4 +117,4 @@ A. すべて、スマホなしで遊べます。食事中にスマホを置く�
 
 ## 次の稽古
 
-1人でじっくり考える体操は、[言葉あそび編](/posts/kotoba-asobi-taiso)と[数あそび編](/posts/suuji-asobi-taiso)へ。
+1人でじっくり考える体操は、[言葉あそび編](/posts/kotoba-asobi-taiso)と[数あそび編](/posts/suuji-asobi-taiso)へ。電車や車の移動の中で使う形は、[帰省の移動が長く感じるのは、区切りが見えないから](/posts/kisei-idou-jikan)にあります。

@@ -525,3 +525,15 @@ rows = [("基本料金", "3,500 → 3,500円", "変化なし", "#fff"), ("端末
 for i, (a, b, c, f) in enumerate(rows):
     y = 62 + i * 70; d.box(300, y, 480, 58, [f"{a}   {b}   {c}"], fs=17, fill=f, bold=(i == 2)); d.arrow(222, 182, 298, y + 29)
 d.text(400, 348, "金額が増えた項目を見つけてから、「なぜ?」を考える", 16, fill=R, bold=True); d.save("zu-smahodai.svg")
+
+# 資料が頭に入る読み方（v6.11 shiryo-atama-ni-hairanai 用）
+d = D(800, 400, "頭に入る読み方は、順番を変えるだけ", "資料が頭に入る読み方の図。最初から順に読むのをやめ、目的を1行で決める、見出しだけ先に読む、節ごとに一言で言うとを書く、の3つの手順で読む。")
+d.text(400, 92, "最初から最後まで、一気に読まない", 19, bold=True, fill=R)
+for i, (t, sub) in enumerate([("1 目的を決める", "読む前に1行だけ"), ("2 見出しを先に読む", "資料の地図を作る"), ("3 節ごとに一言", "「一言で言うと」を書く")]):
+    x = 20 + i * 260
+    d.box(x, 120, 240, 120, fill=Y if i == 0 else "#fff")
+    d.text(x + 120, 168, t, 20, bold=True); d.text(x + 120, 208, sub, 15)
+    if i < 2: d.arrow(x + 246, 180, x + 274, 180)
+d.box(110, 285, 580, 56, "読み終わる頃に、最初を忘れる読み方から抜け出す", fs=18, fill=K, bold=True)
+d.text(400, 372, "分からない言葉は、印だけつけて先に進む", 16, fill=R, bold=True)
+d.save("zu-shiryo-yomikata.svg")
