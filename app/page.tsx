@@ -1,138 +1,179 @@
 import Link from "next/link";
-import PostCard from "@/components/PostCard";
-import { getAllPosts } from "@/lib/posts";
-import { CATEGORIES } from "@/lib/categories";
-import { BELTS, AGES } from "@/lib/posts";
-import { AGE_INFO } from "@/components/AgeChip";
-import { PROBLEMS } from "@/lib/problems";
-import { BELT_INFO } from "@/components/BeltChip";
-import { SITE_NAME, SITE_TAGLINE, SITE_URL } from "@/lib/site";
+import { DATASET_LIST } from "@/datasets";
+import { ARTICLE_LIST } from "@/articles";
+import { getCategoryColor, getCategoryEmoji } from "@/lib/categoryColors";
+import { OperatorStrip } from "@/components/OperatorStrip";
+import { TOPICS } from "@/lib/topics";
+import { WORRIES } from "@/lib/worries";
+import { UPDATES } from "@/lib/updates";
 
-const KUN = [
-  "スマホは置いて、まず考えるべし",
-  "AIの答えは、一度疑ってかかるべし",
-  "迷ったら、紙に書き出すべし",
-  "続かなくても、恥じるべからず",
-];
+export default function HomePage() {
+  const latestArticles = ARTICLE_LIST.filter((a) => !a.noindex).slice(0, 8);
+  const featuredArticles = ARTICLE_LIST.filter((a) => a.featured && !a.noindex).slice(0, 4);
 
-export const metadata = { alternates: { canonical: SITE_URL } };
+  const categories = Array.from(new Set(DATASET_LIST.map((d) => d.category))).map((category) => ({
+    category,
+    count: DATASET_LIST.filter((d) => d.category === category).length
+  }));
 
-// 編集選定の入口記事(アクセス解析ではなく、サイトの看板として道場主が選んだ4本)
-const POPULAR_SLUGS = ["datsudeji-toha-5-kata", "ansan-3kufu", "uragawa-5tejun", "tegaki-nikki-3kagetsu"];
-
-export default function Home() {
-  const all = getAllPosts().filter((p) => !p.noindex);
-  const latest = all.slice(0, 6);
-  const popular = POPULAR_SLUGS.map((s) => all.find((p) => p.slug === s)).filter((p): p is NonNullable<typeof p> => Boolean(p));
-  const levels = BELTS.filter((b) => all.some((p) => p.belt === b));
-  const cats = CATEGORIES.filter((c) => all.some((p) => p.category === c.label));
   return (
-    <main className="max-w-5xl mx-auto px-5">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([
-        { "@context": "https://schema.org", "@type": "Person", name: `${SITE_NAME} 道場主`, url: `${SITE_URL}/about`, knowsAbout: ["フェルミ推定", "ロジックツリー", "仮説思考", "課題設計"] },
-      ]) }} />
-      <section className="pt-14 pb-12 text-center">
-        <span className="stamp text-sm px-3 py-1 mb-6">入門者 随時募集中</span>
-        <h1 className="font-display text-5xl md:text-7xl leading-tight mt-4">
-          <span className="marker">{SITE_NAME}</span>
-        </h1>
-        <p className="font-hand font-semibold text-xl md:text-2xl mt-6">{SITE_TAGLINE}</p>
-        <p className="text-sm text-sumi-soft mt-4 max-w-xl mx-auto leading-relaxed">
-          検索もAIも、答えはくれます。でも、問うのも、選ぶのも、確かめるのも、自分の頭。身近な例題で、考える力を少しずつ鍛える稽古場です。
-        </p>
-        <ul className="mt-8 grid sm:grid-cols-3 gap-4 text-left">
-          {[["/category/taiso", "紙もペンもいらない頭の体操", "通勤中や待ち時間に、1〜3分で。頭の中だけでできます。"], ["/level/white", "紙とペンで考える稽古", "書き出す・分ける・比べる。5分から始められます。"], ["/training", "仕事にも効く考え方", "ざっくり計算、原因のしぼり込みなどを、身近な例題で。"]].map(([h, t, d]) => (
-            <li key={h}><Link href={h} className="fuda block p-4 h-full"><span className="font-hand font-semibold text-lg block">{t}</span><span className="text-xs text-sumi-soft leading-relaxed block mt-1">{d}</span></Link></li>
-          ))}
-        </ul>
-      </section>
+    <div>
+      <p className="dm-eyebrow">都道府県統計図鑑</p>
+      <h1>
+        知りたい数字を、
+        <br />
+        みっけ。
+      </h1>
+      <p className="dm-lede">
+        e-Stat・総務省統計局・国土地理院などが公開するオープンデータを、都道府県ごとに見つけて、比べて、
+        意味を読み解ける形に整えました。数字は標本のように、出典・年・単位をつけてお届けします。
+      </p>
 
-      <section aria-labelledby="pb" className="mb-14">
-        <h2 id="pb" className="font-display text-2xl mb-2">悩みから探す</h2>
-        <p className="text-sm text-sumi-soft mb-5">いま困っていることを選ぶと、一言の答えと解決できるページを案内します。</p>
-        <ul className="grid md:grid-cols-2 gap-3 text-sm">
-          {PROBLEMS.slice(0, 6).map((p) => (
-            <li key={p.q}><Link href="/problems" className="fuda block p-3 leading-relaxed"><span className="font-bold">{p.q}</span><span className="block text-xs text-shu mt-1">{p.a}</span></Link></li>
-          ))}
-        </ul>
-        <p className="mt-4 text-sm"><Link href="/problems" className="underline font-bold">ほかの悩みも見る →</Link></p>
-      </section>
+      <OperatorStrip />
 
-      {popular.length > 0 && (
-        <section aria-labelledby="pop" className="mb-14">
-          <h2 id="pop" className="font-display text-2xl mb-2">まず読んでほしい稽古</h2>
-          <p className="text-sm text-sumi-soft mb-5">はじめての方が入口に迷わないよう、道場主が選んだ4本です。サイトの考え方・頭の体操・仕事の考え方・続ける工夫を、1本ずつ。</p>
-          <div className="grid md:grid-cols-2 gap-6">
-            {popular.map((p) => <PostCard key={p.slug} post={p} />)}
+      <h2 style={{ marginTop: 32 }}>新着記事</h2>
+      <div className="dm-article-row-list">
+        {latestArticles.map((a, i) => (
+          <div key={a.slug} className="dm-article-row">
+            {i === 0 && <span className="dm-article-row-badge dm-badge-new">NEW</span>}
+            <Link href={`/articles/${a.slug}`}>{a.title}</Link>
           </div>
-        </section>
-      )}
+        ))}
+      </div>
+      <div className="dm-back-link">
+        <Link href="/articles">解説記事をすべて見る →</Link>
+      </div>
 
-      <section aria-labelledby="lv" className="mb-14">
-        <h2 id="lv" className="font-display text-2xl mb-2">レベルで選ぶ</h2>
-        <p className="text-sm text-sumi-soft mb-5">難易度を帯の色で分けています。いまの自分に合うところから、どうぞ。</p>
-        <ul className="grid grid-cols-2 md:grid-cols-5 gap-4">
-          {levels.map((b) => (
-            <li key={b}>
-              <Link href={`/level/${b}`} className="fuda block h-full">
-                <span className={`block border-b-2 border-sumi px-3 py-1.5 text-xs font-bold ${BELT_INFO[b].cls}`}>{BELT_INFO[b].label}・{BELT_INFO[b].level}</span>
-                <span className="block p-3 text-xs leading-relaxed">{BELT_INFO[b].desc}<span className="block mt-2 font-bold text-shu">{all.filter((p) => p.belt === b).length}本</span></span>
-              </Link>
-            </li>
+      <hr className="dm-divider" />
+
+      <h2 style={{ marginTop: 32 }}>こんな悩み・疑問から探す</h2>
+      <p className="dm-doc-updated" style={{ marginTop: 4 }}>
+        数字そのものより「知りたいこと」から入りたい方へ。答えになる記事・ツールを案内します。
+      </p>
+      <div className="dm-usecase-grid" style={{ marginTop: 12 }}>
+        {WORRIES.map((w) => (
+          <Link key={w.href} href={w.href} className="dm-usecase-card">
+            <p className="dm-usecase-title">{w.worry}</p>
+            <p className="dm-usecase-desc">{w.answer}</p>
+          </Link>
+        ))}
+      </div>
+
+      <div className="dm-usecase-grid" style={{ marginTop: 24 }}>
+        <Link href="/compare" className="dm-usecase-card">
+          <p className="dm-usecase-title">引っ越し・移住先を比べる</p>
+          <p className="dm-usecase-desc">気になる2つの都道府県を、家賃・治安・医療などまとめて比較</p>
+        </Link>
+        <Link href="/articles" className="dm-usecase-card">
+          <p className="dm-usecase-title">自由研究・レポートの下調べ</p>
+          <p className="dm-usecase-desc">出典付きのデータと解説記事を、そのまま資料に使える形で</p>
+        </Link>
+        <Link href="/prefecture/tokyo" className="dm-usecase-card">
+          <p className="dm-usecase-title">地元・出身地を数字で知る</p>
+          <p className="dm-usecase-desc">都道府県ごとのページで、全指標の順位を一気に確認</p>
+        </Link>
+        <Link href="/analysis" className="dm-usecase-card">
+          <p className="dm-usecase-title">地域選定・企画の下調べ</p>
+          <p className="dm-usecase-desc">相関・変動係数から、地域ごとの特徴や関連性を確認</p>
+        </Link>
+      </div>
+
+      <div className="dm-usecase-grid" style={{ marginTop: 14 }}>
+        <Link href="/feature/population" className="dm-usecase-card">
+          <p className="dm-usecase-title">特集: 人口統計</p>
+          <p className="dm-usecase-desc">人口・人口密度・高齢化率・出生率などをまとめて見る</p>
+        </Link>
+        <Link href="/feature/tourism-culture" className="dm-usecase-card">
+          <p className="dm-usecase-title">特集: 観光・地域文化</p>
+          <p className="dm-usecase-desc">文化財・伝統工芸・温泉地・喫茶店文化をまとめて見る</p>
+        </Link>
+      </div>
+
+      <h2 style={{ marginTop: 32 }}>テーマから探す</h2>
+      <div className="dm-usecase-grid" style={{ marginTop: 14 }}>
+        {TOPICS.map((t) => (
+          <Link key={t.slug} href={`/topics/${t.slug}`} className="dm-usecase-card">
+            <p className="dm-usecase-title">{t.title}</p>
+            <p className="dm-usecase-desc">{t.short}</p>
+          </Link>
+        ))}
+      </div>
+
+      <hr className="dm-divider" />
+
+      <div>
+        <h2>おすすめ記事</h2>
+        <div className="dm-article-row-list">
+          {featuredArticles.map((a) => (
+            <div key={a.slug} className="dm-article-row">
+              <span className="dm-article-row-badge dm-badge-hot">PICK</span>
+              <Link href={`/articles/${a.slug}`}>{a.title}</Link>
+            </div>
           ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="age" className="mb-14">
-        <h2 id="age" className="font-display text-2xl mb-2">年齢から探す</h2>
-        <p className="text-sm text-sumi-soft mb-5">帯(レベル)とは別に、子どもと一緒に楽しめる稽古には、目安の年齢を付けています。</p>
-        <ul className="grid md:grid-cols-2 gap-4">
-          {AGES.filter((a) => all.some((p) => p.age === a)).map((a) => (
-            <li key={a}>
-              <Link href={`/age/${a}`} className="fuda block p-4 h-full">
-                <span className="font-hand font-semibold text-lg block">{AGE_INFO[a].label}できる稽古</span>
-                <span className="text-xs text-sumi-soft leading-relaxed block mt-1">{AGE_INFO[a].desc}</span>
-                <span className="block mt-2 text-sm font-bold text-shu">{all.filter((p) => p.age === a).length}本</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="kun" className="fuda p-6 md:p-8 bg-paper-kraft">
-        <h2 id="kun" className="font-display text-2xl mb-4">道場訓</h2>
-        <ol className="space-y-2 font-hand font-semibold text-lg">
-          {KUN.map((k, i) => (
-            <li key={k}><span className="text-shu mr-2">{["一", "二", "三", "四"][i]}、</span>{k}</li>
-          ))}
-        </ol>
-      </section>
-
-      <section aria-labelledby="cat" className="mt-16">
-        <h2 id="cat" className="font-display text-2xl mb-6">テーマで選ぶ</h2>
-        <ul className="grid grid-cols-2 md:grid-cols-3 gap-5">
-          {cats.map((c) => (
-            <li key={c.slug}>
-              <Link href={`/category/${c.slug}`} className="fuda block p-4 h-full">
-                <span className="stamp text-xl px-2 leading-none">{c.kanji}</span>
-                <p className="font-hand font-semibold text-lg mt-3">{c.label}</p>
-                <p className="text-xs text-sumi-soft mt-1 leading-relaxed">{c.desc}</p>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
-
-      <section aria-labelledby="new" className="mt-16">
-        <h2 id="new" className="font-display text-2xl mb-6">新着の稽古</h2>
-        <div className="grid md:grid-cols-2 gap-6">
-          {latest.map((p) => <PostCard key={p.slug} post={p} />)}
         </div>
-      </section>
+        <p className="dm-doc-updated" style={{ marginTop: 8 }}>
+          ※ アクセス解析データではなく、当サイトが選んだおすすめ記事です。
+        </p>
+      </div>
 
-      <section className="mt-16 text-center">
-        <Link href="/about" className="font-hand font-semibold underline">道場主について</Link>
-      </section>
-    </main>
+      <hr className="dm-divider" />
+
+      <h2 style={{ marginTop: 32 }}>自分で試せる分析ツール</h2>
+      <p className="dm-doc-updated" style={{ marginTop: 4 }}>
+        当サイトのデータを使って、その場で計算できる独自ツールです。出典・年つきの数字で、思い込みを確かめられます。
+      </p>
+      <div className="dm-usecase-grid" style={{ marginTop: 12 }}>
+        <Link href="/tools/correlation" className="dm-usecase-card">
+          <p className="dm-usecase-title">相関ツール</p>
+          <p className="dm-usecase-desc">2つの指標を自由に選んで、47都道府県の散布図・相関係数・偏差値をその場で計算</p>
+        </Link>
+        <Link href="/compare" className="dm-usecase-card">
+          <p className="dm-usecase-title">都道府県くらべ</p>
+          <p className="dm-usecase-desc">気になる2つの都道府県を、全指標で横並びに比較</p>
+        </Link>
+        <Link href="/tools/kurashi" className="dm-usecase-card">
+          <p className="dm-usecase-title">くらしツール</p>
+          <p className="dm-usecase-desc">家賃・電気代などの生活費から、暮らしの数字を試算</p>
+        </Link>
+      </div>
+
+      <h2 style={{ marginTop: 32 }}>最近の更新</h2>
+      <div className="dm-article-list">
+        {UPDATES.slice(0, 3).map((u, i) => (
+          <div key={`${u.date}-${i}`} className="dm-article-item">
+            <div className="dm-article-meta">{u.date}</div>
+            <p className="dm-article-excerpt">
+              {u.note.length > 140 ? `${u.note.slice(0, 140)}…` : u.note}
+            </p>
+          </div>
+        ))}
+      </div>
+      <div className="dm-back-link">
+        <Link href="/updates">更新履歴をすべて見る →</Link>
+        {" ／ "}
+        <Link href="/feed.xml">RSSで新着を受け取る →</Link>
+      </div>
+
+      <hr className="dm-divider" />
+
+      <h2>データをカテゴリから探す</h2>
+      <div className="dm-category-grid">
+        {categories.map(({ category, count }) => {
+          const color = getCategoryColor(category);
+          return (
+            <Link
+              key={category}
+              href={`/datasets#${encodeURIComponent(category)}`}
+              className="dm-category-pill"
+              style={{ borderColor: color }}
+            >
+              <span className="dm-category-pill-emoji">{getCategoryEmoji(category)}</span>
+              <span className="dm-category-pill-name">{category}</span>
+              <span className="dm-category-pill-count">{count}</span>
+            </Link>
+          );
+        })}
+      </div>
+    </div>
   );
 }
