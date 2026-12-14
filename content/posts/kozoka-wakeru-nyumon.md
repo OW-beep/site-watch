@@ -15,6 +15,9 @@ tldr:
 sources:
   - "照屋華子・岡田恵子『ロジカル・シンキング 論理的な思考と構成のスキル』(東洋経済新報社)"
 field_note: "分けて整理する考え方は、筆者が業務支援の現場で、課題を整理するときに使ってきた進め方の土台です。守秘義務のため案件の内容は載せず、身近な題材で練習できる形にしています。"
+nayami:
+  - "考えや物を、もれなくダブりなく分けられない"
+  - "整理の仕方が分からない"
 ---
 
 ## 整理の第一歩は、「分ける」こと
@@ -38,6 +41,18 @@ field_note: "分けて整理する考え方は、筆者が業務支援の現場�
 | 立場で分ける | 学生 / 会社員 / 主婦 / 男性 | × 軸が混ざり、重なる |
 
 2つ目がだめな理由は、「男性の会社員」がどちらにも入ってしまう(**ダブり**)うえ、会社員でも主婦でもない人が入る場所がない(**もれ**)からです。「男性」は性別の軸、他は立場の軸と、軸が混ざっています。
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">お客さんを、どう分ける?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">道場主、お客さんを「学生・会社員・主婦・男性」に分けたら、整理できませんでした。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">軸が混ざっているからだ。「男性の会社員」は、どちらに入る?</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">どちらにも入っちゃいます。あと、どれにも入らない人もいます。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">それがダブりともれだ。これなら、こう考えられるね。軸を1つに決めて、年代で分けてみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">19歳以下、20代、30代……これなら、もれもダブりもありません。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。分ける前に、軸を1つ決める。それが整理の第一歩だ。</div></div>
+</div>
 
 ## 手順(10分)
 
@@ -132,4 +147,4 @@ A. 使えます。買い物リスト、荷造り、家計の整理など、日�
 
 ## 次の稽古
 
-分ける力は、数字を扱うときにも役立ちます。次は[フェルミ推定入門](/posts/fermi-nyumon-gohan)で、「分けて掛け算する」練習をします。
+分ける力は、数字を扱うときにも役立ちます。次は[フェルミ推定入門](/posts/fermi-nyumon-gohan)で、「分けて掛け算する」練習をします。分けた因子を数字にして比べるところまで進める稽古は、[比べるときは、因子に分けて数字で見る考え方:習い事選びを例に](/posts/inshi-ni-wakete-kuraberu)で扱っています。

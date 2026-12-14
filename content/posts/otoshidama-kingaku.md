@@ -13,6 +13,9 @@ tldr:
   - "決め方は「相手を数える → 年齢で段階を決める → 人数×金額で総額を出す」の3段"
   - "総額が出てから予算と比べる。超えたら、1人分を場当たりで削らず、段階をそろえて見直す"
 field_note: "この記事の金額の段階と人数は、計算の手順を紹介するための、練習用の仮の例です。実際にいくら渡すのがよいかは、家庭や地域の慣習で大きく変わります。「正解の金額」ではなく、「総額を先に見積もる手順」として読んでください。"
+nayami:
+  - "お年玉の金額をどう決めればいいか分からない"
+  - "お年玉の総額が予算を超えそう"
 ---
 
 ## 1人分は決まるのに、総額が分からない
@@ -24,6 +27,17 @@ field_note: "この記事の金額の段階と人数は、計算の手順を紹�
 お年玉の計算は、実は3段で終わります。相手を数える、段階を決める、掛けて足す。この記事では、仮の例で手順を練習します。
 
 ![お年玉の金額の決め方の図。渡す相手を年齢のグループごとに数え、年齢で金額の段階を決め、人数と金額を掛けて足し、総額を先に出す。](/images/zu-otoshidama.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">お年玉、全部でいくら用意する?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-male.webp" alt="おじいさん"><span class="kaiwa-name">おじいさん</span></div><div class="fukidashi">道場主、孫へのお年玉、1人分は決まるのに、総額が直前まで分からんのです。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">数える順番の問題だ。これなら、こう考えられるね。相手を年齢のグループごとに数えてみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-male.webp" alt="おじいさん"><span class="kaiwa-name">おじいさん</span></div><div class="fukidashi">小学生が2人、中学生が1人、高校生が1人です。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">年齢で金額の段階を決めて、人数と掛けて足す。それで総額が出る。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-male.webp" alt="おじいさん"><span class="kaiwa-name">おじいさん</span></div><div class="fukidashi">先に総額が出れば、新札の用意も慌てませんな。</div></div>
+</div>
 
 ## 手順1:渡す相手を、年齢のグループごとに数える
 
@@ -127,4 +141,4 @@ A. 年齢のグループが上がれば、段階表の上で自然に上がり�
 
 ## 次の稽古
 
-人数×単価で見当をつける練習は、[見当もつかない数を、ざっくり当てる方法とコツ](/posts/fermi-nyumon-gohan)へ。お金の割り振りを場面で考える話は、[割り勘は、1円単位まで割るべきか](/posts/warikan-1en-made)もどうぞ。レジ前で止まらない数え方は、[おつりの計算が、パッと出てこない](/posts/otsuri-keisan)にあります。
+人数×単価で見当をつける練習は、[見当もつかない数を、ざっくり当てる方法とコツ](/posts/fermi-nyumon-gohan)へ。お金の割り振りを場面で考える話は、[割り勘は、1円単位まで割るべきか](/posts/warikan-1en-made)もどうぞ。レジ前で止まらない数え方は、[おつりの計算が、パッと出てこない](/posts/otsuri-keisan)にあります。年末の贈り物の総額を見積もる稽古は、[クリスマスプレゼントの予算、どう決める?](/posts/christmas-present-yosan)もどうぞ。

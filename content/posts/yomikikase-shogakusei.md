@@ -8,6 +8,9 @@ belt: "yellow"
 age: "elem"
 minutes: 8
 field_note: "筆者は、小学生になった子どもへの読み聞かせを続けるべきか迷ったことがあります。自分で読めるのだから、もう必要ないのではないかと思っていました。しかし実際に一緒に読んでみると、自分では選ばないような物語にも興味を示し、難しい漢字や長い文章が出てきても、読み聞かせなら物語の世界に入りやすかったのです。読み聞かせを、文字を覚えるためだけのものと考えなくなりました。"
+nayami:
+  - "小学生に読み聞かせは遅いのか気になる"
+  - "読み聞かせをいつまで続けるか迷っている"
 ---
 
 ## 「もう自分で読めるでしょ」が、卒業の合図になっていないか
@@ -19,6 +22,17 @@ field_note: "筆者は、小学生になった子どもへの読み聞かせを�
 読み聞かせを「ただ読む」時間として見た記事は、[読み聞かせは、ただ読むだけでいいの?](/posts/yomikikase-tada-yomu)にあります。あちらは小さい子どもの話。こちらは、小学生になってからの話です。
 
 ![小学生からの読み聞かせの図。小さいころは文字や言葉に触れる時間だったが、小学生になると、自分では選ばない物語に出会い、感想を言い合う対話の時間に役割が変わる。](/images/zu-yomikikase-shogakusei.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">小学生への読み聞かせ、もう遅い?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">道場主、子どもが自分で読めるようになって、読み聞かせは卒業かなと思って。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">役割が変わる時期だ。これなら、こう考えられるね。自分では選ばない物語に出会えるし、読む力より先の物語も楽しめる。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">感想を言い合う時間にもなりますね。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。文字を教える時間から、対話の時間に変わる。聞きたい間は続けて構わない。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">遅いどころか、別の面白さが出てくる時期なんですね。</div></div>
+</div>
 
 ## 役割の変化1:自分では選ばない物語に、出会える
 

@@ -12,6 +12,9 @@ tldr:
   - "仮説の1つは、検索で即座に答えが出る生活で「思い出そうとする時間」が消えたこと。取り出す回数の問題かもしれない"
   - "確かめ方は小さい実験。すぐ検索せず、ヒントを紙に書いて30秒待つ。それでも生活に支障がある物忘れが続くなら、医療機関への相談を"
 field_note: "筆者は講演の休憩時間に、「スマホを使うようになってから、人の名前や漢字が出てこなくなった」という相談を受けたことがあります。筆者自身も、電話番号を覚えず、必要な情報は検索に頼る生活です。この記事は病気の話ではなく、「思い出す機会」という身近な切り口で整理しています。"
+nayami:
+  - "人の名前がすぐ出てこなくなった"
+  - "物忘れが増えた気がして不安"
 ---
 
 ## 名前が、喉まで出てきて止まる
@@ -23,6 +26,17 @@ field_note: "筆者は講演の休憩時間に、「スマホを使うように�
 ただ、この記事では決めつけをしません。名前が出てこない理由は、1つではないからです。その代わり、「思い出す」という工程に目を向けて、自分で確かめられる小さい実験を紹介します。
 
 ![名前が出てこないときの小さい実験の図。すぐ検索せず30秒待つ、ヒントを紙に書く、出てきたら声に出して使う、の3つ。](/images/zu-namae.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">人の名前が、すぐ出てこない</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-male.webp" alt="おじいさん"><span class="kaiwa-name">おじいさん</span></div><div class="fukidashi">道場主、知っているはずの人の名前が、出てこなくなりまして。スマホのせいでしょうか。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">決めつける前に、話を分けよう。名前が出てこない理由は1つじゃない。これなら、こう考えられるね。すぐ検索せず、30秒だけ紙にヒントを書いてみる小さい実験だ。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-male.webp" alt="おじいさん"><span class="kaiwa-name">おじいさん</span></div><div class="fukidashi">会った場所や、話したことを書くと、出てくることがありますな。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">消えたのは思い出そうとする時間かもしれない。まず確かめてから判断する。それでも続くなら、決めつけずに相談を。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-male.webp" alt="おじいさん"><span class="kaiwa-name">おじいさん</span></div><div class="fukidashi">衰えと決めつけず、確かめることからですね。</div></div>
+</div>
 
 ## 決めつける前に、分けたいこと
 

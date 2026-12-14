@@ -12,6 +12,9 @@ tldr:
   - "見積もり方は「場所に分ける → 1か所の時間を30分単位で仮置き → 合計と使える時間を比べる」の3段"
   - "超えた分は、当日に削るのではなく、始める前に「今年はやらない場所」として外す"
 field_note: "この記事に出てくる場所ごとの時間は、手順を紹介するための練習用の仮の例です。実際の時間は家の広さや汚れ具合で変わります。「正しい時間」ではなく、「先に見積もる手順」として読んでください。"
+nayami:
+  - "大掃除が終わらなくて困っている"
+  - "掃除にかかる時間の見積もり方が分からない"
 ---
 
 ## 朝から始めたのに、夕方になっても終わらない
@@ -38,6 +41,17 @@ field_note: "この記事に出てくる場所ごとの時間は、手順を紹�
 - 冷蔵庫の中
 
 分けたら、あとは1か所ごとの時間を見積もって足すだけです。やることは、お年玉の総額を出すときと変わりません。数える、仮置きする、足す。この3段で、大掃除の全体像は紙の上に現れます。
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">大掃除、全部で何時間かかる?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">道場主、大掃除を朝から始めても、夕方に終わらないんです。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">「家全体」がひとかたまりに見えているからだ。これなら、こう考えられるね。台所、風呂、トイレ、窓、玄関と、場所に分けて書き出してみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">分けてみると、1か所ずつは大したことないですね。時間も30分単位で置けそうです。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">合計と、使える時間を比べる。足りなければ、やる場所を先に決める。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">終わらないのは気合いの問題じゃなくて、見積もりがなかったからなんですね。</div></div>
+</div>
 
 ## 手順1:場所に分けて書き出す
 

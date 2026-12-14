@@ -11,6 +11,9 @@ tldr:
   - "議事録の仕事は会話の再現ではなく、会議のあとの行動を残すこと。追うのは4つだけ"
   - "書く量が減れば、聞く余裕が生まれる。聞き取れなかった場所は、印をつけて後で確かめる"
 field_note: "筆者は、関係者が10人以上参加する会議で議事録を担当した際、全員の発言をそのまま書こうとして入力が追いつかず、重要な決定事項まで書き漏らしたことがあります。この記事は、その反省から使い始めた記録の取り方をもとにしています。"
+nayami:
+  - "議事録のメモが、話す速さに追いつかない"
+  - "会議のメモの取り方が分からない"
 ---
 
 ## 全部書こうとして、全部逃がす
@@ -22,6 +25,17 @@ field_note: "筆者は、関係者が10人以上参加する会議で議事録�
 この記事では、追うものを4つに絞る取り方を紹介します。全部書くのをやめたら、大事なところが残るようになりました。
 
 ![議事録のメモで追うのは4つだけ、という図。決まったこと、課題と保留、担当、期限。発言の丸写しではなく、会議のあとの行動を残す。](/images/zu-gijiroku.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">議事録のメモが、話す速さに追いつかない</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">道場主、会議の議事録、全部書こうとして、大事な決定のところだけ空白になりました。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">書く速さの問題じゃない。書く量の問題だ。これなら、こう考えられるね。追うのは4つだけ。決まったこと、課題と保留、担当、期限。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">発言を全部書かなくていいんですか?</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">議事録は会話の再現じゃない。会議のあとの行動を残すものだ。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">全部書くのをやめたら、大事なところが残るんですね。</div></div>
+</div>
 
 ## 議事録は、会話の再現ではない
 

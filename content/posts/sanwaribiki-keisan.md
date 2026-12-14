@@ -13,6 +13,9 @@ tldr:
   - "3割引は「3割引かれる」ではなく「7割を払う」と読み替えると速い"
   - "手順は、元の値段の1割を出して、それを7倍するだけ。10,000円なら1,000円×7で7,000円"
   - "半額は5割、2割引は8割、25%オフは4分の3。払う割合に直せば、全部同じ型で解ける"
+nayami:
+  - "3割引の値段がすぐ計算できない"
+  - "割引後の金額を暗算したい"
 ---
 
 ## まず、あなたの直感で答えてみて
@@ -27,6 +30,17 @@ tldr:
 どちらだったでしょうか。「3割引」という言葉を聞くと、頭はまず「3割っていくらだっけ」と、引かれる金額を探しに行きます。10,000円の3割は3,000円。そこから10,000−3,000と引き算をして、ようやく7,000円にたどり着く。2段階の計算を、店頭で立ったままやろうとするから、途中で止まってしまうのです。
 
 この記事では、その2段階を1段階に減らす見方を紹介します。カギは、「引かれる分」ではなく「払う分」から考えることです。
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">10,000円の3割引、いくら払う?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-chugakusei.webp" alt="中学生"><span class="kaiwa-name">中学生</span></div><div class="fukidashi">道場主、10,000円の3割引、レジでいくら払うか、計算で止まります。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">引かれる分を探しに行くから2段階になる。これなら、こう考えられるね。3割引は、7割を払うということだ。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-chugakusei.webp" alt="中学生"><span class="kaiwa-name">中学生</span></div><div class="fukidashi">1割が1,000円だから、7倍して7,000円。1段階で出ました。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。払う側から考える型だ。半額も2割引も、同じ型でいける。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-chugakusei.webp" alt="中学生"><span class="kaiwa-name">中学生</span></div><div class="fukidashi">引く分じゃなく、払う分を見るんですね。</div></div>
+</div>
 
 ## 3割引は、「7割を払う」ということ
 
@@ -111,4 +125,4 @@ tldr:
 
 ## 次の稽古
 
-「表示の数字を、払う金額に直して考える」型は、[10%ポイント還元と10%値引き、得なのはどっち?](/posts/point-kangen-vs-nebiki)でも使っています。割合のモメごとをもう1つ解いてみたい方は、[回数券は10%オフ?9%オフ?数字のモメごとを、1杯100円で解いてみる](/posts/kaisuken-waribiki)もどうぞ。
+「表示の数字を、払う金額に直して考える」型は、[同じ割合でも、比べる土台が違う](/posts/point-kangen-vs-nebiki)でも使っています。割合のモメごとをもう1つ解いてみたい方は、[回数券は10%オフ?9%オフ?数字のモメごとを、1杯100円で解いてみる](/posts/kaisuken-waribiki)もどうぞ。

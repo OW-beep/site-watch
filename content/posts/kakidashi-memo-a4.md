@@ -15,6 +15,9 @@ tldr:
   - "手順は、テーマを書く → 制限時間で書き出す → 丸で囲んで分ける → 結論を一文にする"
   - "きれいに書かず、速く書くのがコツ。1日1枚から続ける"
 field_note: "頭の中を紙に出すやり方は、筆者が仕事の打ち合わせの前に、考えることを整理するために使ってきた進め方です。この記事では、その型を日常の悩みにも使える形で紹介します。"
+nayami:
+  - "頭の中がごちゃごちゃして、考えがまとまらない"
+  - "考えを整理する方法が知りたい"
 ---
 
 ## 頭の中がごちゃごちゃするとき
@@ -24,6 +27,17 @@ field_note: "頭の中を紙に出すやり方は、筆者が仕事の打ち合�
 道具は、A4用紙1枚とペンだけ。スマホのメモ帳ではなく、紙を使うのには理由があります。紙は、画面の大きさや通知に邪魔されず、**全体を一望できる**からです。
 
 ![書き出しメモの4ステップ。テーマを書く、書き出す、丸で囲む、結論を一文にする。](/images/zu-kakidashi.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">頭がぐるぐるして、進まない</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">道場主、やることが多くて、頭の中でぐるぐる回って進みません。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">頭の中で抱えているからだ。これなら、こう考えられるね。A4用紙を横にして、テーマを上に書く。次に3分だけ、浮かんだことを1行ずつ書く。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">上手に書かなくていいんですか?</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">いい。同じことを何度書いてもいい。出し切ったら、同じ仲間を丸で囲む。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">囲んでみたら、結局やることは2つでした。紙に出すと、全体が見えるんですね。</div></div>
+</div>
 
 ## 書き出しメモの手順
 

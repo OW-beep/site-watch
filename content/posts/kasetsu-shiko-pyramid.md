@@ -16,6 +16,9 @@ sources:
   - "細谷功『地頭力を鍛える 問題解決に活かす「フェルミ推定」』(東洋経済新報社、2007年)"
   - "照屋華子・岡田恵子『ロジカル・シンキング 論理的な思考と構成のスキル』(東洋経済新報社)"
 field_note: "仮説思考は、筆者が仕事で実際に使ってきた考え方のひとつです。守秘義務のため、実際の案件の数字は載せられないので、この記事では身近な例題で練習できるようにしています。"
+nayami:
+  - "仮説思考のやり方が分からない"
+  - "仕事の考えを速くしたい"
 ---
 
 ## 仮説思考とは
@@ -25,6 +28,17 @@ field_note: "仮説思考は、筆者が仕事で実際に使ってきた考え�
 前回のパン屋の例を続けます。「先月、リピート客が150人減った」ところまで分かっています。数字はすべて仮のものです。
 
 ![ピラミッド構造の図。結論を、3つの根拠とそれぞれのデータで支える。](/images/zu-pyramid.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">リピート客が減った原因は?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">道場主、パン屋のリピート客が150人減りました。情報を全部集めてから考えようとして、進みません。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">順番が逆だ。これなら、こう考えられるね。先に仮の答えを置く。近所に新しい店ができた、味が変わった、値上げの影響。候補を出してみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">候補が出ると、確かめるデータが決まりますね。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。必要なデータだけ集めて、結果を見て仮の答えを直す。それが速さの正体だ。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">全部集める前に、先に仮説なんですね。</div></div>
+</div>
 
 ## ステップ1:仮説を立てる
 

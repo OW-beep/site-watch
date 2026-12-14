@@ -12,6 +12,9 @@ tldr:
 sources:
   - "照屋華子・岡田恵子『ロジカル・シンキング 論理的な思考と構成のスキル』(東洋経済新報社)"
 field_note: "この書き出しは、筆者が複数の立場の人が参加する打ち合わせの前に続けている準備です。守秘義務のため、案件の中身は載せられませんが、書き出す項目と順番は、そのまま紹介しています。"
+nayami:
+  - "会議で何を決めるのか曖昧なまま参加している"
+  - "会議の準備の仕方が分からない"
 ---
 
 ## 使っている場面
@@ -19,6 +22,17 @@ field_note: "この書き出しは、筆者が複数の立場の人が参加す�
 筆者は、自治体関連のシステム導入・標準化プロジェクトで、自治体担当者、システム事業者、プロジェクト関係者など、**複数の立場の人が参加する打ち合わせ**の前に、この準備をしています。守秘義務のため、案件の中身はお伝えできませんが、そこで使っている習慣を紹介します。
 
 特に、進捗確認や、課題への対応方針を決める会議では、**参加者によって認識が異なる**ことがあります。そのため、事前準備を意識しています。
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">会議の前に、何を準備する?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">道場主、会議に出ても、認識がずれたまま終わることが多くて。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">準備は会議の前にするものだ。これなら、こう考えられるね。A4用紙1枚に「今日、何を決めるのか」を先に書き出してみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">決めたいことが見えると、話がそれたときに戻れますね。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。前回の議事録と課題も確認して、1枚に収める。それが会議前の書き出しだ。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-f.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">会議の成否は、始まる前に半分決まるんですね。</div></div>
+</div>
 
 ## やっていること:A4用紙1枚の書き出し
 

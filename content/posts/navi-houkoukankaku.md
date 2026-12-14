@@ -10,6 +10,9 @@ minutes: 8
 field_note: "筆者が初めての訪問先へ地図アプリの指示だけで向かい、帰り道に同じ場所で進む方向が分からなくなった経験をもとに書いています。その後、目印を確認してから動くようにして、景色が残るようになった実感があります。"
 sources:
   - Louisa Dahmani、Véronique D. Bohbot「Habitual use of GPS negatively impacts spatial memory during self-guided navigation」(Scientific Reports、2020年)
+nayami:
+  - "カーナビ頼りで、道を覚えていない"
+  - "方向感覚を鍛えたい"
 ---
 
 ## 行きは着いたのに、帰りが分からない

@@ -7,6 +7,9 @@ excerpt: "親のために脳トレドリルを買ったのに、「効果ない�
 belt: "blue"
 minutes: 9
 field_note: "筆者は、親のために脳トレドリルを購入した方から相談を受けたことがあります。本人は最初こそ取り組んでいたものの、次第に問題を解くこと自体が負担になっていきました。一方で、昔の写真を見ながら思い出話をしたり、買い物の献立を相談したりする時間は、本人にとって楽しそうでした。この記事は、その相談をもとに、勧める側の考え方を整理したものです。"
+nayami:
+  - "親の認知症予防に脳トレドリルは意味があるか知りたい"
+  - "親と一緒にできる頭の体操を探している"
 ---
 
 ## 「効果ない」と聞いて、不安になる側の気持ち
@@ -18,6 +21,17 @@ field_note: "筆者は、親のために脳トレドリルを購入した方か�
 では、ドリルは意味がないのか。そうとも言い切れません。物差しを変えると、見え方が変わります。この記事は、ドリルを「やる側」ではなく「買う側・勧める側・一緒にやる側」の視点で考えます。
 
 ![親の脳トレドリルの図。予防できるかどうかの物差しでは言い切れないが、一緒に頭を使う時間や、本人が楽しめているかという物差しで見ると、ドリルの位置づけが変わる。](/images/zu-oya-noutore.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">脳トレドリル、意味はある?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-female.webp" alt="おばあさん"><span class="kaiwa-name">おばあさん</span></div><div class="fukidashi">道場主、脳トレドリル、予防の効果はないと聞いて、やる意味があるのか不安で。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">物差しの置き方の問題だ。「予防できるか」で測ると、言い切れない、が答えになる。これなら、こう考えられるね。一緒に頭を使う時間になっているか、楽しめているかで見てみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-female.webp" alt="おばあさん"><span class="kaiwa-name">おばあさん</span></div><div class="fukidashi">孫と一緒に1ページ解くのは、楽しいですよ。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">なら、そのドリルは時間を作る道具として働いている。ページを進めることが目的じゃない。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-elderly-female.webp" alt="おばあさん"><span class="kaiwa-name">おばあさん</span></div><div class="fukidashi">楽しめているなら、続ける意味はあるんですね。</div></div>
+</div>
 
 ## 物差し1:予防できるか、では測らない
 

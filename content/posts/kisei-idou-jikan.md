@@ -13,6 +13,9 @@ tldr:
   - "直し方は、移動を区間に分け、区間ごとの時間を書き出して、合計と「今どの区間か」を先に知ること"
   - "区間ごとに、言葉遊びや数遊びなど道具のいらない頭の体操を1つ置くと、待ち時間が稽古の時間に変わる"
 field_note: "この記事に出てくる帰省ルートと所要時間は、手順を紹介するための練習用の仮の例です。実際の時間は当日の運行状況で変わります。「正解のルート」ではなく、「移動時間を先に読む手順」として読んでください。"
+nayami:
+  - "帰省の移動時間が長く感じてつらい"
+  - "移動時間をうまく使いたい"
 ---
 
 ## 出発して30分で、「まだ着かない」が始まる
@@ -32,6 +35,17 @@ field_note: "この記事に出てくる帰省ルートと所要時間は、手�
 子どもは、その状態をもっと素直に受けています。「あとどれくらい?」という質問は、「区切りを教えてほしい」という合図です。だから、出発前に移動を区間に分けて、区間ごとの時間を書き出しておく。それだけで、「まだ着かない」への答え方が変わります。「あと2時間」ではなく、「次の乗り換えまで、あと15分」と答えられるようになるからです。
 
 区間に分ける作業は、大きな仕事を小さく割る進め方とまったく同じです。やることは3段だけです。
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">帰省の3時間、長く感じる</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-boy.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">道場主、実家までの3時間、長くて「まだ着かない」ってなります。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">区切りのない、1つの大きな時間に見えているからだ。これなら、こう考えられるね。家から駅、電車、乗り換え、バスと、区間に分けてみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-boy.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">区間ごとに時間が分かると、「次の駅まで20分」って思えます。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">区切りと見通しがある時間は、同じ長さでも短く感じる。区間ごとに頭の体操を1つ置くのもいい。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-boy.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">分ければ、3時間も短く感じるんですね。</div></div>
+</div>
 
 ## 手順1:移動を、乗りものごとの区間に分ける
 

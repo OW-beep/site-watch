@@ -2,7 +2,7 @@
 title: "引っ越し先が決められないとき:迷いを点数にして比べる方法(判断軸と重み)"
 category: "地頭稽古"
 date: "2026-10-26"
-updated: "2026-11-20"
+updated: "2026-12-12"
 excerpt: "候補ごとに良い点が違うと、決められなくなります。判断軸と重みで点数にすると、迷いの正体が見えてきます。"
 belt: "yellow"
 training: true
@@ -15,6 +15,9 @@ tldr:
   - "軸ごとに点をつけ、大事な軸ほど大きい重みをかけて合計する"
   - "重みを変えると順位が変わる。決め手は、自分が何を大事にするか"
 field_note: "候補を比べる物差し(判断軸)を先に決める進め方は、筆者が業務支援の現場で、選択肢を比べるときに使ってきたやり方です。点数は、自分の大事にしたいことを知るために使います。"
+nayami:
+  - "引っ越し先が決められずに迷っている"
+  - "候補を比べて決める方法が知りたい"
 ---
 
 ## 良い点が、部屋ごとに違う
@@ -24,6 +27,29 @@ field_note: "候補を比べる物差し(判断軸)を先に決める進め方�
 こういうときは、**感覚のまま比べずに、比べる基準を先に決めます**。この基準を判断軸と呼びます。
 
 ![判断軸と重みで部屋を比べる表。家賃、通勤、広さ、駅から、の4軸を重みつきで採点し、部屋Aが36点、Bが29点、Cが33点でAが1位。広さの重みを4にするとCが1位に変わる。](/images/zu-hikkoshi.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">一長一短の部屋、どう決める?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">道場主、部屋Aは通勤が楽だけど狭い、Bは広いけど駅から遠い。決められません。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">感覚のまま比べているからだ。これなら、こう考えられるね。比べる基準を先に決めよう。家賃、通勤、広さ、駅からの距離。どれを大事にする?</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">家賃と通勤です。重みを大きくして、点をつけてみます。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">点数に重みを掛けて合計する。迷いは数字に変えると、比べられるようになる。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">Aが36点で1位。決められないのは、基準がなかったからなんですね。</div></div>
+</div>
+
+## まず前提を置く
+
+考え始める前に、前提・目的・定義を言葉に置きます（[前提と目的と定義を先に置く考え方](/posts/zentei-mokuteki-teigi)）。
+
+| 置くもの | この記事の例題では |
+|---|---|
+| 目的 | 候補を、感覚でなく判断軸と重みで比べること |
+| 定義 | 「比べる」は軸ごとに点数を付け、重みをかけて合計すること。軸は重ならず漏れなく分ける（家賃と年間費用を両方入れると二重に数える） |
+| 前提 | 点数と重みは仮の例。重みは自分の暮らし方で決まる |
+
+重みの前提が変われば順位も変わります。順位が重みに左右されること自体が、大事な情報です。結論は前提条件つきです。自分の前提に置き換えて読んでください。
 
 ## 手順
 
@@ -128,6 +154,10 @@ Zが1位になります。結論は「価格を最優先ならX、カメラを�
 
 </details>
 
+**自分の前提で置き換える練習**：自分の候補を置き、判断軸を重ならず分けて、点数と重みは自分の前提で付けてみてください。重みを1つ変えて順位が変わるかも確かめます。決めたあと、重み付けが合っていたかを記録します。予想と結果がずれたら、そのずれを一言残してください。ずれの記録が、次の当たりの精度を上げます（[考える進め方は7つの手順](/posts/shiko-7tejun)）。
+
+
+
 ## ツールで試す
 
 計算が面倒なときは、[判断軸×重みの比較ツール](/tools/hikaku)が使えます。軸と点数を入れると、合計が自動で出ます(入力内容は保存されません)。
@@ -163,4 +193,4 @@ AIに比較を頼むときは、「判断軸を5つ出して、それぞれ何�
 
 ## 次の稽古
 
-選ぶときの考え方を、仕事の場面に広げたのが、[課題設計](/posts/kadai-sekkei-helpdesk)の「優先度づけ」です。
+選ぶときの考え方を、仕事の場面に広げたのが、[課題設計](/posts/kadai-sekkei-helpdesk)の「優先度づけ」です。因子を数字にして比べる手順は、[比べるときは、因子に分けて数字で見る考え方:習い事選びを例に](/posts/inshi-ni-wakete-kuraberu)でも扱っています。

@@ -13,6 +13,9 @@ tldr:
   - "説明が長いほど子どもが離れるのは、答えが「完成品」で届き、考える出番がなくなるから"
   - "返し方の型は3つ。聞き返す、一緒に調べる、短く答える"
   - "すぐ答えてよい場面もある。大事なのは「いつも完成品を渡さない」こと"
+nayami:
+  - "子どもの「なぜ?」にどう答えればいいか分からない"
+  - "子どもの考える力を伸ばしたい"
 ---
 
 ## 会話の実況:「どうして雨が降るの?」
@@ -38,6 +41,17 @@ tldr:
 そこへ完成品の答えが届くと、子どもに残る作業は「聞く」だけになります。考える出番がなくなった会話は、子どもにとって、少し退屈です。興味が移るのは、自然な反応だと言えます。
 
 もちろん、すぐ答えることが悪いわけではありません。あとで述べるように、すぐ答えたほうがいい場面もあります。問題は、**いつも完成品を渡してしまうこと**です。
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">「どうして雨が降るの?」への返し方</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">道場主、子どもに「どうして雨が降るの?」と聞かれて、丁寧に説明したら、途中で興味をなくしてしまいました。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">説明が正しくても、完成品の答えは考える出番を消してしまう。これなら、こう考えられるね。まず「どう思う?」と聞き返してみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">子どもの予想を聞いてから、一緒に確かめるんですね。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。答えを渡すより、考える出番を残す。それが聞き返しの型だ。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-mother.webp" alt="お母さん"><span class="kaiwa-name">お母さん</span></div><div class="fukidashi">すぐ答えなくていいんですね。</div></div>
+</div>
 
 ## 返し方の型は、3つ
 

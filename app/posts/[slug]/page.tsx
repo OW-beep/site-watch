@@ -71,6 +71,13 @@ export default async function PostPage({ params }: { params: { slug: string } })
       <h1 className="font-hand font-semibold text-3xl md:text-4xl leading-snug mb-5">{meta.title}</h1>
       <Byline date={meta.date} updated={meta.updated} />
 
+      {meta.nayami.length > 0 && (
+        <section className="fuda p-5 mb-8 bg-white" aria-label="こんな悩みには">
+          <p className="font-display text-lg mb-2">こんな悩みには</p>
+          <ul className="list-disc pl-5 space-y-1 text-sm">{meta.nayami.map((n) => <li key={n}>{n}</li>)}</ul>
+          <p className="text-xs text-sumi-soft mt-3">悩みの入口から入って、考え方の型を持ち帰る記事です。結論は前提で変わるので、自分の前提に置き換えて読んでください。</p>
+        </section>
+      )}
       {meta.tldr.length > 0 && (
         <section className="fuda p-5 bg-marker/40 mb-8">
           <p className="font-display text-lg mb-2">今日の要点</p>

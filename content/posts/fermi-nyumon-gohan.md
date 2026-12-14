@@ -16,6 +16,9 @@ tldr:
 sources:
   - "細谷功『地頭力を鍛える 問題解決に活かす「フェルミ推定」』(東洋経済新報社、2007年)"
 field_note: "フェルミ推定は、筆者が仕事で実際に使ってきた考え方のひとつです。守秘義務のため、実際の案件の数字は載せられないので、この記事では身近な例題で練習できるようにしています。"
+nayami:
+  - "フェルミ推定のやり方が分からない"
+  - "大きな数をざっくり計算できるようになりたい"
 ---
 
 ## 調べなくても、見当はつけられる
@@ -31,6 +34,18 @@ field_note: "フェルミ推定は、筆者が仕事で実際に使ってきた�
 **見当もつかない数は、知っている身近な数字に分けて掛け算すると、桁の合う見当がつけられる。**
 
 たとえば「1年に食べるごはんは何杯か」なら、「1日3回 × 1回1杯 × 365日」と分けて掛けるだけです。大事なのは、細かい正確さではなく、**10なのか、1,000なのか、1万なのかという桁が合っているか**です。仕事で「ひと言で言うと?」と聞かれたら、この短文の形で答えられます。「分けられる形に直して、身近な数字で掛けました」と、根拠までひと言で添えられるのが、この考え方の強さです。
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">1年に食べるごはんは、何杯?</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-chugakusei.webp" alt="中学生"><span class="kaiwa-name">中学生</span></div><div class="fukidashi">道場主、「1年に食べるごはんは何杯?」なんて、調べないと分かりません。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">正確な数はいらない。見当でいいんだ。これなら、こう考えられるね。1日に何回食べる?</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-chugakusei.webp" alt="中学生"><span class="kaiwa-name">中学生</span></div><div class="fukidashi">3回です。1回1杯として、1日3杯。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">1年は365日だ。掛けてみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-chugakusei.webp" alt="中学生"><span class="kaiwa-name">中学生</span></div><div class="fukidashi">3×365で、約1,100杯。分けたら、知っている数字だけで出ました。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。見当もつかない数は、身近な数字に分けて掛ける。それで桁が合う。</div></div>
+</div>
 
 ## 4つのステップ
 

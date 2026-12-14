@@ -42,7 +42,25 @@ body {
   .prose-dojo figcaption { font-size: .8rem; line-height: 1.6; padding: .6rem .9rem; border-top: 2px solid rgba(26,26,26,.15); color: #5b5b57; margin: 0; }
   .fig-hint { display: none; font-size: 11px; padding: .3rem .9rem 0; margin: 0 !important; color: #5b5b57; }
   @media (max-width: 700px) { .fig-hint { display: block; } }
-  .prose-dojo table { display: block; overflow-x: auto; }
+  .prose-dojo table { display: block; overflow-x: auto; border-collapse: collapse; margin: 1.6em 0; font-size: .95em; }
+  .prose-dojo th, .prose-dojo td { border: 2px solid #1a1a1a; padding: .5em .8em; text-align: left; white-space: nowrap; background: #fff; }
+  .prose-dojo th { background: #eadfc6; font-weight: 700; }
+  .prose-dojo tr:nth-child(even) td { background: #fbf9f3; }
+  /* 道場主と入門者の会話 */
+  .kaiwa { margin: 2em 0; padding: 1.2em 1em .4em; border: 2.5px solid #1a1a1a; box-shadow: 5px 5px 0 #1a1a1a; background: #fffdf5; }
+  .kaiwa-title { font-family: var(--font-yusei); font-size: 1.05em; margin: 0 0 1em; }
+  .kaiwa-title::before { content: "例題 "; color: #d8352a; }
+  .kaiwa-row { display: flex; gap: .8em; margin-bottom: 1.1em; align-items: flex-start; }
+  .kaiwa-row.rev { flex-direction: row-reverse; }
+  .kaiwa-who { flex: 0 0 64px; text-align: center; }
+  .prose-dojo .kaiwa-who img { width: 64px; height: 64px; margin: 0; border: 2px solid #1a1a1a; border-radius: 50%; object-fit: cover; box-shadow: 3px 3px 0 #1a1a1a; }
+  .kaiwa-name { display: block; font-size: .72rem; font-weight: 700; margin-top: .3em; }
+  .fukidashi { position: relative; flex: 1; background: #fff; border: 2.5px solid #1a1a1a; border-radius: 12px; padding: .7em 1em; line-height: 1.8; }
+  .fukidashi::before { content: ""; position: absolute; top: 22px; left: -9px; width: 14px; height: 14px; background: #fff; border-left: 2.5px solid #1a1a1a; border-bottom: 2.5px solid #1a1a1a; transform: rotate(45deg); }
+  .kaiwa-row.rev .fukidashi { background: #eef3fb; }
+  .kaiwa-row.rev .fukidashi::before { left: auto; right: -9px; background: #eef3fb; border-left: 0; border-bottom: 0; border-right: 2.5px solid #1a1a1a; border-top: 2.5px solid #1a1a1a; }
+  .fukidashi p { margin: 0; }
+  @media (max-width: 700px) { .kaiwa-who { flex-basis: 48px; } .prose-dojo .kaiwa-who img { width: 48px; height: 48px; } }
 }
 @media (prefers-reduced-motion: reduce) { .fuda { transition: none; } }
 

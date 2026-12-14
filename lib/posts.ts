@@ -21,7 +21,7 @@ export type PostBook = {
 };
 export type PostMeta = {
   slug: string; title: string; category: string; date: string; updated?: string;
-  excerpt: string; belt: Belt; noindex: boolean; tldr: string[];
+  excerpt: string; belt: Belt; noindex: boolean; tldr: string[]; nayami: string[];
   training: boolean; minutes?: number; track?: string;
   sources: string[]; fieldNote?: string; age?: Age;
   books: PostBook[]; booksHeading?: string;
@@ -39,6 +39,7 @@ function meta(slug: string, d: Record<string, unknown>): PostMeta {
     belt: ((BELTS as readonly string[]).includes(String(d.belt)) ? d.belt : "white") as Belt,
     noindex: Boolean(d.noindex),
     tldr: Array.isArray(d.tldr) ? d.tldr.map(String) : [],
+    nayami: Array.isArray(d.nayami) ? d.nayami.map(String) : [],
     training: Boolean(d.training),
     minutes: d.minutes ? Number(d.minutes) : undefined,
     track: d.track ? String(d.track) : undefined,

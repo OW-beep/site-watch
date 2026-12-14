@@ -13,6 +13,9 @@ tldr:
   - "引く数を分けると追える。100-30=70、70-7=63"
   - "きりのいい数に寄せて計算し、あとで調整する手もある。102-37なら、100-37+2で65"
 field_note: "筆者も、資料の枚数を数えていたときに、100-37がすぐに出てこなかったことがあります。紙に書けばできるのに、頭の中だと数字が分からなくなります。その後、引く数を小さく分けて引く練習をしてみたら、苦手というより、一度に処理しすぎていたのだと気づきました。この記事は、そのやり方をまとめたものです。"
+nayami:
+  - "引き算の暗算が苦手"
+  - "おつりの計算がすぐ出てこない"
 ---
 
 ## 100-37と聞いて、頭が止まる
@@ -24,6 +27,17 @@ field_note: "筆者も、資料の枚数を数えていたときに、100-37が�
 先に言っておくと、これは「計算が苦手」なのとは、少し違います。原因はたいてい、**一度に全部を処理しようとしている**ことです。この記事では、処理を小さく分けるやり方を紹介します。
 
 ![引き算の暗算の図。100-37は、まず30を引いて70、残りの7を引いて63。102-37は100に寄せて計算し、寄せた分の2を足して65。確かめは63+37=100。](/images/zu-hikizan-ansan.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">100−37を、頭の中で解く</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-girl.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">道場主、100−37が、すぐ出てこないんです。筆算ならできるのに。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">一度に全部やろうとしているからだ。これなら、こう考えられるね。37を30と7に分けて、まず30だけ引いてみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-girl.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">100−30=70。次に7を引いて、63です。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">難しい計算を、簡単な計算2つに割っただけだ。覚えるのは途中の70、1つだけ。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-girl.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">分けて引けば、頭の中でも追えるんですね。</div></div>
+</div>
 
 ## 引く数を、分けて引く
 

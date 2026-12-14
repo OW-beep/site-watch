@@ -2,7 +2,7 @@
 title: "AIにうまく聞くコツ:目的・条件・形の3点セットで、答えが変わる"
 category: "AI対策道場"
 date: "2026-11-03"
-updated: "2026-11-20"
+updated: "2026-12-12"
 excerpt: "AIの答えがぼんやりするときは、聞き方を変えてみましょう。目的・条件・形の3点を伝えるだけで、使える答えが返ってきやすくなります。練習問題と回答例つき。"
 belt: "white"
 training: true
@@ -15,6 +15,9 @@ tldr:
 sources:
   - "総務省・経済産業省「AI事業者ガイドライン」(2024年4月に第1.0版を公表。以後、改訂されています。AIを使うときの基本的な考え方の参考資料)"
 field_note: "目的・条件・形を先にそろえる聞き方は、筆者が仕事で依頼を受けるときに確認してきた「目的・成果物・期限」の考え方と、同じ発想です。聞く側と受ける側、どちらでも使えます。"
+nayami:
+  - "AIに聞いても、ぼんやりした答えしか返ってこない"
+  - "AIへの質問の仕方が分からない"
 ---
 
 ## 答えがぼんやりするのは、聞き方のせいかもしれない
@@ -22,6 +25,29 @@ field_note: "目的・条件・形を先にそろえる聞き方は、筆者が�
 AIに質問したのに、一般的でぼんやりした答えが返ってきた。そんな経験はありませんか。原因の多くは、**聞き方があいまい**なことです。人に頼むときと同じで、「旅行の計画を立てて」だけでは、相手も困ります。
 
 ![AIへの聞き方の図。あいまいな聞き方に、目的、条件、形の3点を足すと、使える答えになる。](/images/zu-ai-kiku.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">AIの答えが、ぼんやりする</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">道場主、AIに「旅行の計画を立てて」と聞いたら、ぼんやりした答えでした。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">聞き方があいまいだからだ。人に頼むときと同じだよ。これなら、こう考えられるね。目的、条件、形の3点を足してみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">家族3人の2泊3日、予算10万円で電車移動、1日ごとの表で、と伝えたら使える答えになりました。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そうだ。答えの質は、聞き方の質で決まる。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/chara-nyumon-m.webp" alt="入門者"><span class="kaiwa-name">入門者</span></div><div class="fukidashi">目的・条件・形、覚えておきます。</div></div>
+</div>
+
+## まず前提を置く
+
+考え始める前に、前提・目的・定義を言葉に置きます（[前提と目的と定義を先に置く考え方](/posts/zentei-mokuteki-teigi)）。
+
+| 置くもの | この記事の例題では |
+|---|---|
+| 目的 | AIや人に聞くとき、欲しい答えが返ってくる聞き方をすること |
+| 定義 | 質問文の構成要素は、目的・条件・形の3つ（軸は「答えを決める要素」）。足りない情報は聞いてもらう |
+| 前提 | 目的と条件は自分の状況から置くもの。例文の予算や時間は仮の例 |
+
+目的の前提が変われば、条件も形も変わります。聞く前に意図（何を変えたいか）を言葉にすることが先です。結論は前提条件つきです。自分の前提に置き換えて読んでください。
 
 ## 3点セット
 
@@ -72,6 +98,10 @@ AIに質問したのに、一般的でぼんやりした答えが返ってきた
 条件の中に、「**できないこと(卵が使えない)」**が入っていると、答えが使えるものになりやすくなります。
 
 </details>
+
+**自分の前提で置き換える練習**：自分が実際に聞きたいことを1つ置き、目的・条件・形に分けて書き直してみてください。返ってきた答えがずれたら、どの要素が足りなかったかを記録します。予想と結果がずれたら、そのずれを一言残してください。ずれの記録が、次の当たりの精度を上げます（[考える進め方は7つの手順](/posts/shiko-7tejun)）。
+
+
 
 ## 仕事の場面で使うと、こうなる
 

@@ -14,6 +14,9 @@ tldr:
   - "暗算のコツは、むずかしい数を、やさしい数に変えてから計算すること"
   - "3つの工夫:切りのいい数に寄せる、位ごとに分ける、25や5を100や10の仲間として考える"
   - "頭の中だけでできる。通勤中や待ち時間に試せる"
+nayami:
+  - "暗算が苦手で、計算に時間がかかる"
+  - "買い物の合計が暗算できない"
 ---
 
 ## 暗算が苦手でも、大丈夫
@@ -21,6 +24,18 @@ tldr:
 暗算が苦手な人の多くは、**数をそのまま計算しようとしている**だけです。コツは、むずかしい数を、**やさしい数に変えてから**計算すること。3つの工夫を覚えれば、頭の中で計算がしやすくなります。
 
 ![暗算の工夫の図。切りのいい数に寄せて補正する、位ごとに分ける、25や5を使って倍と半分で考える。](/images/zu-ansan.svg)
+
+例題で進めます。
+
+<div class="kaiwa">
+<p class="kaiwa-title">98+47を、頭の中で解く</p>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-boy.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">道場主、98+47って、頭の中でやると数字が逃げちゃいます。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そのまま足そうとするからだ。これなら、こう考えられるね。98は100に近い。まず100+47にしてみよう。</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-boy.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">147です。でも、2多く足してますよね?</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">そう、その2を最後に引く。147−2は?</div></div>
+<div class="kaiwa-row rev"><div class="kaiwa-who"><img src="/images/persona-shogakusei-boy.webp" alt="小学生"><span class="kaiwa-name">小学生</span></div><div class="fukidashi">145! 先にやさしい数に変えて、あとで直すんですね。</div></div>
+<div class="kaiwa-row"><div class="kaiwa-who"><img src="/images/chara-dojoshu.webp" alt="道場主"><span class="kaiwa-name">道場主</span></div><div class="fukidashi">その通り。暗算は、数の形を変える稽古だ。</div></div>
+</div>
 
 ## 3つの工夫
 

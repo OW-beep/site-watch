@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>概算ドリル｜脱デジ道場</title>
+    <meta name="description" content="買い物の合計を、100円単位の概算で当てる10問のドリル。正確な暗算ではなく、数字の大きさの見当をつける練習です。紙と鉛筆でもできます。" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet" />
+    <style>
+      button { min-height: 2.75rem; }
+      * { box-sizing: border-box; }
+      :root{
+        --bg:#f6f2e9; --bg-grid:rgba(38,54,72,.07);
+        --paper:#fffdf7; --paper2:#efe9db;
+        --ink:#1c2733; --ink-soft:#4c5a68; --line:#d8d0bf;
+        --accent:#b73a2a; --accent-ink:#fff;
+        --teal:#2f6f6a; --good:#2e6b34; --good-bg:#e3efe0;
+        --bad:#a83226; --bad-bg:#f7e3de;
+        --chip:#26364a; --chip-ink:#f6f2e9;
+        --shadow:0 2px 0 rgba(28,39,51,.9);
+      }
+      @media (prefers-color-scheme: dark){
+        :root{
+          --bg:#141a21; --bg-grid:rgba(246,242,233,.06);
+          --paper:#1e2731; --paper2:#26313d;
+          --ink:#ece7da; --ink-soft:#aeb9c2; --line:#3a4653;
+          --accent:#d95f4b; --accent-ink:#141a21;
+          --teal:#4fa39b; --good:#8fce96; --good-bg:#22392a;
+          --bad:#f0927f; --bad-bg:#3d2622;
+          --chip:#ece7da; --chip-ink:#1c2733;
+          --shadow:0 2px 0 rgba(0,0,0,.7);
+        }
+      }
+      html{ -webkit-text-size-adjust:100%; }
+      body{
+        margin:0; color:var(--ink);
+        font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;
+        background:
+          repeating-linear-gradient(0deg, var(--bg-grid) 0 1px, transparent 1px 28px),
+          repeating-linear-gradient(90deg, var(--bg-grid) 0 1px, transparent 1px 28px),
+          var(--bg);
+        line-height:1.75;
+      }
+      .wrap{ max-width:720px; margin:0 auto; padding:20px 16px 56px; }
+      h1,h2{ font-family:"Shippori Mincho","Hiragino Mincho ProN","Yu Mincho",serif; line-height:1.35; margin:0; }
+      p{ margin:0; }
+      .kicker{ font-size:.8rem; font-weight:700; letter-spacing:.14em; color:var(--accent); }
+      .hero h1{ font-size:clamp(1.7rem,6vw,2.4rem); font-weight:800; margin:.25em 0 .35em; }
+      .hero .lead{ color:var(--ink-soft); font-size:.98rem; max-width:38em; }
+      .rules{ display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:20px 0 26px; }
+      .rule{ background:var(--paper); border:1.5px solid var(--ink); border-radius:6px; box-shadow:var(--shadow); padding:12px 14px; }
+      .rule b{ display:block; font-size:.95rem; margin-bottom:2px; }
+      .rule span{ font-size:.82rem; color:var(--ink-soft); line-height:1.6; display:block; }
+      @media (max-width:640px){ .rules{ grid-template-columns:1fr; } .rule{ display:flex; gap:12px; align-items:baseline; } .rule b{ white-space:nowrap; } }
+      .panel{ background:var(--paper); border:1.5px solid var(--ink); border-radius:8px; box-shadow:var(--shadow); padding:22px 20px 26px; }
+      .progress{ font-size:.85rem; font-weight:700; color:var(--ink-soft); letter-spacing:.08em; }
+      .bar{ height:8px; background:var(--paper2); border:1px solid var(--line); border-radius:4px; margin:6px 0 18px; overflow:hidden; }
+      .bar i{ display:block; height:100%; background:var(--teal); width:0; transition:width .3s; }
+      .items{ list-style:none; margin:0 0 18px; padding:0; }
+      .items li{ display:flex; justify-content:space-between; padding:8px 4px; border-bottom:1px dashed var(--line); font-size:1.05rem; }
+      .items .price{ font-weight:700; font-variant-numeric:tabular-nums; }
+      .q{ font-weight:700; margin-bottom:12px; }
+      .choices{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+      @media (max-width:480px){ .choices{ grid-template-columns:1fr; } }
+      .choice{
+        appearance:none; cursor:pointer; font:inherit; font-weight:700; font-size:1.05rem;
+        background:var(--paper); color:var(--ink);
+        border:1.5px solid var(--ink); border-radius:6px; padding:12px;
+      }
+      .choice:hover:not(:disabled){ background:var(--paper2); }
+      .choice:disabled{ cursor:default; opacity:.85; }
+      .choice.correct{ background:var(--good-bg); border-color:var(--good); color:var(--good); }
+      .choice.wrong{ background:var(--bad-bg); border-color:var(--bad); color:var(--bad); }
+      .explain{ margin-top:16px; padding:14px 16px; border-radius:6px; background:var(--paper2); font-size:.95rem; display:none; }
+      .explain.show{ display:block; }
+      .explain b{ display:block; margin-bottom:4px; }
+      .next{
+        appearance:none; cursor:pointer; font:inherit; font-weight:700;
+        background:var(--accent); color:var(--accent-ink);
+        border:1.5px solid var(--ink); border-radius:6px; padding:12px 28px; margin-top:18px;
+        display:none;
+      }
+      .next.show{ display:inline-block; }
+      .result{ text-align:center; padding:10px 0 4px; }
+      .result .score{ font-family:"Shippori Mincho",serif; font-size:2.2rem; font-weight:800; margin:8px 0; }
+      .result p{ color:var(--ink-soft); max-width:34em; margin:0 auto 10px; }
+      .foot{ margin-top:26px; font-size:.88rem; color:var(--ink-soft); }
+      .foot a{ color:var(--teal); font-weight:700; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="hero">
+        <p class="kicker">脱デジ道場 ・ 道具箱</p>
+        <h1>概算ドリル</h1>
+        <p class="lead">買い物の合計を、正確に計算するのではなく「100円単位の概算」で当てます。レジに並ぶ前に、予算を超えていないかを見張るための練習です。</p>
+      </header>
+
+      <div class="rules">
+        <div class="rule"><b>10問で終わり</b><span>全10問で終了します。続けさせる仕掛けはありません。</span></div>
+        <div class="rule"><b>切り上げで数える</b><span>各品物を100円単位に切り上げて足した金額が「概算」です。</span></div>
+        <div class="rule"><b>紙でもできます</b><span>値段を紙に書いて、切り上げて足すだけ。画面なしでも同じ練習です。</span></div>
+      </div>
+
+      <main class="panel" id="panel">
+        <p class="progress" id="progress">第1問 / 全10問</p>
+        <div class="bar"><i id="barfill"></i></div>
+        <div id="stage"></div>
+      </main>
+
+      <p class="foot">
+        やり方の詳しい説明は、記事
+        <a href="/posts/kaimono-gaisan">「正確さより、概算で先に読む考え方:買い物の合計を例に」</a>
+        へ。ほかの頭の体操は
+        <a href="/tools/datsu-digi-game-okiba.html">ゲーム置き場</a>
+        にあります。
+      </p>
+    </div>
+
+    <script>
+      var GOODS = [
+        ["牛乳", 198], ["食パン", 158], ["卵（10個）", 268], ["豆腐", 98],
+        ["鶏むね肉", 412], ["豚こま切れ", 486], ["玉ねぎ（3個）", 198],
+        ["にんじん", 128], ["じゃがいも（4個）", 248], ["トマト", 178],
+        ["きゅうり", 88], ["レタス", 168], ["ヨーグルト", 148],
+        ["納豆（3パック）", 118], ["味噌", 348], ["醤油", 298],
+        ["米（2kg）", 1180], ["パスタ", 218], ["缶詰（ツナ）", 188],
+        ["チーズ", 328], ["ハム", 258], ["バナナ", 198],
+        ["りんご", 158], ["みかん（袋）", 398], ["お茶（2L）", 128],
+        ["コーヒー豆", 698], ["洗剤", 448], ["シャンプー", 598],
+        ["ティッシュ（5箱）", 348], ["歯みがき粉", 278]
+      ];
+      var TOTAL = 10;
+      var state = { q: 0, score: 0, items: [], answer: 0, exact: 0 };
+
+      function shuffle(a) {
+        for (var i = a.length - 1; i > 0; i--) {
+          var j = Math.floor(Math.random() * (i + 1));
+          var t = a[i]; a[i] = a[j]; a[j] = t;
+        }
+        return a;
+      }
+      function yen(n) { return n.toLocaleString("ja-JP") + "円"; }
+      function ceil100(n) { return Math.ceil(n / 100) * 100; }
+
+      function makeQuestion() {
+        var count = 3 + Math.floor(Math.random() * 3); // 3〜5品
+        var pool = shuffle(GOODS.slice());
+        state.items = pool.slice(0, count);
+        state.exact = state.items.reduce(function (s, g) { return s + g[1]; }, 0);
+        state.answer = state.items.reduce(function (s, g) { return s + ceil100(g[1]); }, 0);
+      }
+
+      function render() {
+        var stage = document.getElementById("stage");
+        document.getElementById("progress").textContent = "第" + (state.q + 1) + "問 / 全" + TOTAL + "問";
+        document.getElementById("barfill").style.width = (state.q / TOTAL * 100) + "%";
+        makeQuestion();
+
+        var choices = [state.answer];
+        var offsets = shuffle([-300, -200, -100, 100, 200, 300]);
+        for (var i = 0; choices.length < 4 && i < offsets.length; i++) {
+          var c = state.answer + offsets[i];
+          if (c > 0 && choices.indexOf(c) === -1) choices.push(c);
+        }
+        shuffle(choices);
+
+        var html = '<ul class="items">';
+        state.items.forEach(function (g) {
+          html += "<li><span>" + g[0] + '</span><span class="price">' + yen(g[1]) + "</span></li>";
+        });
+        html += "</ul>";
+        html += '<p class="q">各品物を100円単位に切り上げて足すと、概算はいくらですか?</p>';
+        html += '<div class="choices">';
+        choices.forEach(function (c) {
+          html += '<button class="choice" data-v="' + c + '">' + yen(c) + "</button>";
+        });
+        html += "</div>";
+        html += '<div class="explain" id="explain"></div>';
+        html += '<button class="next" id="next">' + (state.q + 1 === TOTAL ? "結果を見る" : "次の問題へ") + "</button>";
+        stage.innerHTML = html;
+
+        var btns = stage.querySelectorAll(".choice");
+        btns.forEach(function (b) {
+          b.addEventListener("click", function () { answer(parseInt(b.dataset.v, 10), btns); });
+        });
+        document.getElementById("next").addEventListener("click", next);
+      }
+
+      function answer(v, btns) {
+        var ok = v === state.answer;
+        if (ok) state.score++;
+        btns.forEach(function (b) {
+          b.disabled = true;
+          var bv = parseInt(b.dataset.v, 10);
+          if (bv === state.answer) b.classList.add("correct");
+          else if (bv === v) b.classList.add("wrong");
+        });
+        var parts = state.items.map(function (g) {
+          return g[0] + " " + g[1] + "円 → " + ceil100(g[1]) + "円";
+        }).join("、");
+        var ex = document.getElementById("explain");
+        ex.innerHTML =
+          "<b>" + (ok ? "正解です。" : "惜しい。正解は " + yen(state.answer) + " です。") + "</b>" +
+          "切り上げると、" + parts + "。合計は " + yen(state.answer) + " です。" +
+          "実際の合計は " + yen(state.exact) + " で、概算は少し多めに出ます。" +
+          "この「少し多め」が、レジで予算を超えないための余白になります。";
+        ex.classList.add("show");
+        document.getElementById("next").classList.add("show");
+      }
+
+      function next() {
+        state.q++;
+        if (state.q >= TOTAL) return finish();
+        render();
+      }
+
+      function finish() {
+        document.getElementById("progress").textContent = "終了";
+        document.getElementById("barfill").style.width = "100%";
+        var msg;
+        if (state.score >= 9) msg = "概算の感覚がしっかり身についています。買い物の最中も、頭の中で同じことができるはずです。";
+        else if (state.score >= 6) msg = "だいたいの見当はついています。切り上げを1品ずつ確実にやると、さらに安定します。";
+        else msg = "まずは「100円単位に切り上げて足す」手順を、紙に書いて試してみてください。書く回数が増えるほど、頭の中でもできるようになります。";
+        document.getElementById("stage").innerHTML =
+          '<div class="result"><p>全' + TOTAL + '問、お疲れさまでした。</p>' +
+          '<p class="score">' + state.score + " / " + TOTAL + " 問正解</p>" +
+          "<p>" + msg + "</p>" +
+          "<p>今日の練習はここまでです。次は、実際の買い物で1回だけ試してみてください。</p>" +
+          '<button class="next show" id="again">もう一度やる</button></div>';
+        document.getElementById("again").addEventListener("click", function () {
+          state.q = 0; state.score = 0; render();
+        });
+      }
+
+      render();
+    </script>
+  </body>
+</html>

@@ -38,6 +38,20 @@ export default function StartPage() {
         </ul>
       </section>
       <section>
+        <h2 className={h2}>こんな悩みには</h2>
+        <p className="mb-3">悩みの言い回しから入れる記事です。結論は前提で変わるので、自分の前提に置き換えて読んでください。考え方の進め方そのものは、<Link href="/posts/shiko-7tejun" className="underline font-bold">考える進め方は7つの手順</Link>が骨格になります。</p>
+        <ul className="list-disc pl-5 space-y-1.5">
+          <li><Link href="/posts/nayami-kodomo-sumaho" className="underline font-bold">子どもにスマホを持たせるべきか迷っている</Link></li>
+          <li><Link href="/posts/nayami-naraigoto" className="underline font-bold">習い事は本当に必要なのか悩んでいる</Link></li>
+          <li><Link href="/posts/nayami-mochiie-chintai" className="underline font-bold">持ち家と賃貸、どちらが得か分からない</Link></li>
+          <li><Link href="/problems" className="underline font-bold">ほかの悩みから探す</Link></li>
+        </ul>
+      </section>
+      <section>
+        <h2 className={h2}>質問の型から選ぶ</h2>
+        <p>「どっちが得?」「いくらかかる?」「なぜ?」など、質問は10の型に分かれます。自分の悩みに近い型から記事を選ぶなら、<Link href="/posts/shitsumon-10-kata" className="underline font-bold">質問は10の型に分かれる</Link>が目次になります。</p>
+      </section>
+      <section>
         <h2 className={h2}>3. 稽古の進め方</h2>
         <ol className="list-decimal pl-5 space-y-1.5">
           <li>記事を読み、図解で全体をつかむ</li>
